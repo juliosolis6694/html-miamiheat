@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NBA Standings</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="bar-icon">
+    <img src="https://1000logos.net/wp-content/uploads/2021/04/Miami-Heat-logo-768x363.png" style="width: 100%; height: auto;"></div>
+
+    <ul>
+        <li><a href="index.html" target="_blank">Home</a></li>
+        <li><a href="about.html" target="_blank">About</a></li>
+        <li><a href="roster.html" target="_blank">Roster</a></li>
+        <li><a href="schedule.html" target="_blank">Schedule</a></li>
+        <li><a href="standings.html" target="_blank">Standings</a></li>
+</div>
+
+
+
+<div class="standings-container">
+    <div class="standings-card">
+
+        <h1 class="standings-title">
+            <img src="https://cdn.freebiesupply.com/images/large/2x/nba-logo-transparent.png" class="nba-logo">Eastern Conference Standings</h1>
+        
+        <table class="standings-table">
+            <tr>
+                <th>Seed</th>
+                <th>Team</th>
+                <th>W</th>
+                <th>L</th>
+                <th>PCT</th>
+                <th>GB</th>
+            </tr>
+            <tr class="team-row">
+                <td>1.</td>
+                <td class="team-cell">Detroit Pistons
+                    <span class="nextgame"> Next gm: vs. Mil (4/8 @ 7PM)</span>
+                </td>
+                <td>57</td>
+                <td>22</td>
+                <td>.722</td>
+                <td>-</td>
+            </tr>
+            <tr class="team-row">
+                <td>2.</td>
+                <td class="team-cell">Boston Celtics
+                    <span class="nextgame"> Next gm: @ Cha (4/7 @ 8PM)</span>
+                </td>
+                <td>53</td>
+                <td>25</td>
+                <td>.679</td>
+                <td>3.5</td>
+            </tr>
+            <tr class="team-row">
+                <td>3.</td>
+                <td class="team-cell">New York Knicks
+                    <span class="nextgame"> Next gm: vs NYK (4/9 @ 7:30PM)</span>
+                </td>
+                <td>51</td>
+                <td>28</td>
+                <td>.646</td>
+                <td>6.0</td>
+            </tr>
+            <tr class="team-row">
+                <td>4.</td>
+                <td class="team-cell">Cleveland Cavaliers
+                    <span class="nextgame"> Next gm: vs ATL (4/8 @ 7PM)</span>
+                </td>
+                <td>50</td>
+                <td>29</td>
+                <td>.633</td>
+                <td>7.0</td>
+            </tr>
+            <tr class="team-row">
+                <td>5.</td>
+                <td class="team-cell">Atlanta Hawks
+                    <span class="nextgame"> Next gm: @ CLE (4/8 @ 8PM)</span>
+                </td>
+                <td>45</td>
+                <td>34</td>
+                <td>.570</td>
+                <td>12.0</td>
+            </tr>
+            <tr class="team-row">
+                <td>6.</td>
+                <td class="team-cell">Toronto Raptors
+                    <span class="nextgame"> Next gm: vs MIA (4/7 @ 7:30PM)</span>
+                </td>
+                <td>43</td>
+                <td>35</td>
+                <td>.551</td>
+                <td>13.5</td>
+            </tr>
+            <tr class="team-row">
+                <td>7.</td>
+                <td class="team-cell">Philadelphia 76ers *
+                    <span class="nextgame"> Next gm: @ HOU (4/9 @ 8PM)</span>
+                </td>
+                <td>43</td>
+                <td>36</td>
+                <td>.544</td>
+                <td>14.0</td>
+            </tr>
+            <tr class="team-row">
+                <td>8.</td>
+                <td class="team-cell">Charlotte Hornets *
+                    <span class="nextgame"> Next gm: vs BOS (4/7 @ 8PM)</span>
+                </td>
+                <td>43</td>
+                <td>36</td>
+                <td>.544</td>
+                <td>14.0</td>
+            </tr>
+            <tr class="team-row">
+                <td>9.</td>
+                <td class="team-cell">Orlando Magic *
+                    <span class="nextgame"> Next gm: vs MIN (4/8 @ 7PM)</span>
+                </td>
+                <td>43</td>
+                <td>36</td>
+                <td>.544</td>
+                <td>14.0</td>
+            </tr>
+            <tr class="team-row">
+                <td >10.</td>
+                <td class="team-cell">Miami Heat *
+                    <span class="nextgame"> Next gm: @ TOR (4/7 @ 7:30PM)</span>
+                </td>
+                <td>41</td>
+                <td>37</td>
+                <td>.526</td>
+                <td>15.5</td>
+            </tr>
+        </table>
+
+        <h2 class="footnote">(*) Indicates the team is in the Play-In Tournament</h2>
+
+    </div>
+</div>
+
+
+<style>
+    .nba-logo {
+        width: 40px;
+        height: 65px;
+        vertical-align: middle;
+        margin-right: 10px;
+        aspect-ratio: 3/2;
+        object-fit: contain;
+    }
+    .team-cell {
+        position: relative;
+        cursor: pointer;
+    }
+    /* Hidden pop-up box*/
+    .nextgame {
+        visibility: hidden;
+        opacity: 0;
+        position: absolute;
+        bottom: 120%;
+        left: 50%; 
+        transform: translateX(-50%);
+        background: rgba(0, 0, 0, 0.90);
+        color: #ffffff;
+        padding: 8px 12px;
+        border: #ffffff solid 1px;
+        border-radius: 6px;
+        font-size: 14px;
+        font-family: 'Bebas Neue', sans-serif;
+        white-space: nowrap;
+        transition: opacity 0.3s ease;  
+        z-index: 10;
+    }
+    /* Nextgame arrow*/
+    .nextgame::after {
+        content: "";
+        position: absolute;
+        top: 100%;
+        left: 50%;
+        transform: translateX(-50%);
+        border-width: 6px;
+        border-style: solid;
+        border-color: #ffffff transparent transparent transparent;
+    }
+    /* Show pop-up on hover*/
+    .team-cell:hover .nextgame {
+        visibility: visible;
+        opacity: 1;
+    }
+    .footnote {
+        text-align: center;
+        font-size: 11px;
+        margin-bottom: -10px;
+        color: #ffffff;
+        letter-spacing: 1px;
+    }
+    body {
+        background: linear-gradient(90deg, #F9A01B, #98002E)
+    }
+    .sidebar {
+        position: fixed; /*keep sidebar in place when scrolling*/
+        left: 0; /*align to left*/
+        top: 0; /*align to top*/
+        width: 155px; /*set width of sidebar*/  
+        height: 100vh; /*make sidebar full height*/
+        background: linear-gradient(360deg, #111111, #000000); /*set background color of sidebar*/
+        color: #ffffff; /*set text color of sidebar*/
+        padding: 15px; /*add padding to sidebar*/  
+        box-sizing: border-box; /*include padding in width and height calculations*/
+        overflow-y: auto; /*add vertical scrollbar if content exceeds sidebar height*/
+        transform: translateX(-110px); /*move sidebar to the left by its width*/
+        transition: transform 0.5s; /*add transition for hover effect*/
+        box-shadow: 4px 0 40px rgba(0, 0, 0, 0.5); /* Add shadow to the right edge of the sidebar */
+    }
+    .sidebar:hover {
+        transform: translateX(0); /*move sidebar back to original position on hover*/
+    }
+    .sidebar:hover ~ .standings-container {
+        margin-left: 155px; /* Shift content to the right when sidebar is hovered */
+    }
+    .sidebar img {
+        margin-top: 0; /* Removes top margin for the heading */
+        padding: 10px; /* Add padding to the heading */
+    }
+    .sidebar ul {
+        list-style-type: none; /* Remove default list styling */
+        padding: 0px; /* Remove default padding */
+        font-weight: bold;
+    }
+    .sidebar li {
+        margin-bottom: 20px; /* Add space between list items */
+    }
+    .sidebar a {
+        color: #ffffff; /* Set link color */
+        text-decoration: none; /* Remove underline from links */
+        display: block; /* Make links fill the entire list item */
+        padding: 12px; /* Add padding to links */
+        border-radius: 5px; /* Add rounded corners to links */
+        transition: background-color 0.4s; /* Add transition for hover effect */
+        font-family: 'Bebas Neue', sans-serif;
+    }
+    .sidebar a {
+        position: relative;
+        overflow: hidden;
+    }
+    .sidebar a:hover {
+        background-color: #98002E; /* Set hover background color */
+    }
+    .sidebar a::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0%;
+        height: 100%;
+        background-color: #F9A01B;
+        z-index: -1;
+        transition: width 0.4s ease;
+    }
+    .sidebar a:hover::before {
+        width: 100%;
+    }
+    .bar-icon {
+        display: flex; /* Use flexbox to center the image */
+        justify-content: center; /* Center horizontally */
+        align-items: center; /* Center vertically */
+        height: 75px; /* Set a fixed height for the icon container */
+    }
+    /* Full-page container */
+    .standings-container {
+        margin-left: 45px; /* space for sidebar */
+        padding: 35px;
+        transition: margin-left 0.5s ease; /* Smooth transition when sidebar is hovered */
+    }
+    /* Card that fills the page */
+    .standings-card {
+        justify-content: center;
+        width: auto;
+        margin-left: -10px;
+        background: rgba(0, 0, 0, 0.75);
+        border: 1px solid #ffffff;
+        border-radius: 15px;
+        padding: 25px;
+        box-shadow: 0 0 25px rgba(0,0,0,0.55);
+        color: white;
+        font-family: 'Bebas Neue', sans-serif;
+    }
+    /* Title */
+    .standings-title {
+        text-align: center;
+        justify-content: center;
+        font-size: 49px;
+        letter-spacing: 4px;
+        margin-bottom: 21px;
+        margin-top: 10px;
+        color: #F9A01B;
+    }
+    /* Table styling */
+    .standings-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 22px;
+    }
+    .standings-table th {
+        background: #98002E;
+        padding: 6px;
+        font-size: 19px;
+        letter-spacing: 1px;
+    }
+    .standings-table td {
+        padding: 7px;
+        border-bottom: 1px solid #F9A01B;
+    }
+    .standings-table th,
+    .standings-table td {
+        text-align: center; /* allings text in both columns*/
+    }
+    .standings-table tr:hover {
+        background: linear-gradient(90deg, #F9A01B, #98002E);
+        transition: 0.3s;
+        cursor: pointer;
+    }
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
